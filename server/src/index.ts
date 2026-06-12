@@ -1,10 +1,11 @@
 import express from "express";
+
 import "dotenv/config";
 
 const app = express();
 const PORT = process.env.PORT || 30001;
 
-app.get("/", (req, res) => {
+app.get("/", (_req, res) => {
   res.send("hello from server...");
 });
 
